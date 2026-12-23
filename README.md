@@ -25,7 +25,7 @@ I build web platforms with **Next.js** and **Node.js**, and mobile apps with **R
 ## Experience
 
 <p align="center">
-  <img src="assets/experience.svg" width="98.5%" alt="Full Stack Developer at Geecon Systems Pvt. Ltd., Mira Bhayandar, Mumbai, January 2026 to present: company web products, checkout, admin panels, website CMS and customer sites. Freelance Full Stack Developer, 2023 to present, for clients in India and the UK. React Native Intern at Geecon Systems, May to December 2025: mobile screens, navigation, reusable components, REST APIs, storage and sign-in.">
+  <img src="assets/experience.svg" width="98.5%" alt="Full Stack Developer at Geecon Systems Pvt. Ltd., Mira Bhayandar, Mumbai, January 2026 to present: payments, admin panels, CMS platforms and customer sites. Freelance Full Stack Developer, 2023 to present, for clients in India and the UK. Full Stack Developer Intern at Geecon Systems, May to December 2025: React Native app features, reusable components, navigation, REST APIs and local storage.">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -62,7 +62,7 @@ Real products built with teams and clients. Each card shows my role and what I w
 | Project | My part | Built with |
 | :-- | :-- | :-- |
 | **School management ERP** | Login and roles, gate security, library and transport modules, automated tests | Next.js, PostgreSQL, Prisma, TanStack Query |
-| **Visual website builder** | Inline editor, link manager, media uploads with WebP conversion, CSV import | Next.js, TypeScript |
+| **Showoff CMS** | Inline editor, link manager, media uploads with WebP conversion, CSV import | Next.js, Turborepo, Prisma, MySQL |
 
 </details>
 
@@ -74,7 +74,7 @@ Projects I designed and developed on my own.
 
 <p align="center">
   <a href="https://aayu-docs.vercel.app/"><img src="assets/project-aayudocs.svg" width="49%" alt="AayuDocs: online workspace with 75 PDF, image and AI tools. Opens the live site."></a>
-  <a href="https://github.com/satyamgupta77/PortfolioS"><img src="assets/project-portfolio.svg" width="49%" alt="PortfolioS: animated portfolio in Next.js and GSAP. Opens the source code."></a>
+  <a href="https://satyam-portfolio-kappa.vercel.app"><img src="assets/project-portfolio.svg" width="49%" alt="PortfolioS: animated portfolio in Next.js and GSAP. Opens the live site."></a>
 </p>
 <p align="center">
   <a href="https://github.com/satyamgupta77/GenAI"><img src="assets/project-genai.svg" width="49%" alt="GenAI Assistant: tool-calling chat assistant with Groq and Tavily. Opens the source code."></a>

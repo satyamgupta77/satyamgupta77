@@ -52,8 +52,10 @@ async function load() {
       langs.set(node.name, l);
     }
 
+  const year = user.contributionsCollection.contributionCalendar;
   return {
-    year: user.contributionsCollection.contributionCalendar,
+    active: year.weeks.flatMap((w) => w.contributionDays).filter((x) => x.contributionCount > 0).length,
+    year,
     days: [...days].sort(([a], [b]) => (a < b ? -1 : 1)),
     total, commits,
     prs: user.pullRequests.totalCount,
@@ -103,20 +105,19 @@ function overview(d, s) {
     T(32, 52, "GitHub stats", 24, TEXT, 600) +
     stat(32, 128, d.year.totalContributions, "contributions, last year", AMBER) +
     stat(330, 128, d.commits, "commits since " + d.since, CORAL) +
-    stat(32, 226, d.prs, "pull requests opened", MINT) +
+    (d.prs ? stat(32, 226, d.prs, "pull requests opened", MINT) : stat(32, 226, d.active, "active days, last year", MINT)) +
     stat(330, 226, d.repos, "public repositories", SKY));
 }
 
 function streak(d, s) {
   const bar = (y, n, label, c, max) => T(32, y, fmt(n), 40, c, 800) + T(568, y - 4, label, 19, MUTED, 400, "end") +
     `<rect x="32" y="${y + 13}" width="536" height="10" rx="5" fill="${TRACK}"/><rect class="gx" x="32" y="${y + 13}" width="${Math.max(10, 536 * n / Math.max(1, max))}" height="10" rx="5" fill="${c}"/>`;
-  const active = d.year.weeks.flatMap((w) => w.contributionDays).filter((x) => x.contributionCount > 0).length;
-  const all = d.year.weeks.flatMap((w) => w.contributionDays).length;
+  const active = d.year.weeks.filter((w) => w.contributionDays.some((x) => x.contributionCount > 0)).length;
   save("streak.svg", 600, 300, `Current streak ${s.current} days, longest ${s.longest} days`,
     T(32, 52, "Streaks", 24, TEXT, 600) +
     bar(106, s.current, "day current streak", AMBER, s.longest) +
     bar(178, s.longest, "day longest streak", MINT, s.longest) +
-    bar(250, active, "active days, last year", SKY, all));
+    bar(250, active, "active weeks, last year", SKY, d.year.weeks.length));
 }
 
 function languages(d) {
@@ -145,7 +146,8 @@ function trophies(d, s) {
     ["Best streak", s.longest, [3, 7, 14, 30, 60, 100, 365], SKY],
     ["Repositories", d.repos, [5, 10, 20, 50, 100], AMBER],
     ["Languages", d.langs.length, [2, 4, 6, 8, 12, 16, 24], CORAL],
-  ];
+    ["Active days", d.active, [10, 25, 50, 100, 200, 300], MINT],
+  ].filter(([, v, steps]) => v >= steps[0]).slice(0, 6); // leave out anything not started yet
   save("trophies.svg", 600, 300, "Milestones: " + items.map(([n, v]) => `${n} ${v}`).join(", "),
     T(32, 52, "Milestones", 24, TEXT, 600) + items.map(([name, v, steps, c], i) => {
       const cx = 122 + (i % 3) * 178, cy = 112 + Math.floor(i / 3) * 112, R = 32;

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://satyam77.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FFB454?style=for-the-badge&logo=netlify&logoColor=0B0E14" alt="Portfolio"></a>
+  <a href="https://satyam-portfolio-kappa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFB454?style=for-the-badge&logo=vercel&logoColor=0B0E14" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/satyam-gupta-180720sg"><img src="https://img.shields.io/badge/LinkedIn-7AA8FF?style=for-the-badge&logoColor=0B0E14" alt="LinkedIn"></a>
   <a href="mailto:forsatyam2018@gmail.com"><img src="https://img.shields.io/badge/Email-FF7A59?style=for-the-badge&logo=gmail&logoColor=0B0E14" alt="Email"></a>
   <a href="https://orcid.org/0009-0007-1213-1007"><img src="https://img.shields.io/badge/ORCID-5CE1C6?style=for-the-badge&logo=orcid&logoColor=0B0E14" alt="ORCID"></a>
@@ -78,7 +78,7 @@ Projects I designed and developed on my own.
 </p>
 <p align="center">
   <a href="https://github.com/satyamgupta77/GenAI"><img src="assets/project-genai.svg" width="49%" alt="GenAI Assistant: tool-calling chat assistant with Groq and Tavily. Opens the source code."></a>
-  <a href="https://github.com/satyamgupta77/country-population"><img src="assets/project-worldatlas.svg" width="49%" alt="WorldAtlas: country explorer in React and Vite. Opens the source code."></a>
+  <a href="https://country-population-one.vercel.app"><img src="assets/project-worldatlas.svg" width="49%" alt="WorldAtlas: country explorer in React and Vite. Opens the live site."></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -146,4 +146,4 @@ Projects I designed and developed on my own.
 
 Need a web platform, a mobile app, or both from one developer? Tell me what you are building.
 
-**Email:** [forsatyam2018@gmail.com](mailto:forsatyam2018@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [satyam-gupta-180720sg](https://www.linkedin.com/in/satyam-gupta-180720sg) &nbsp;·&nbsp; **Portfolio:** [satyam77.netlify.app](https://satyam77.netlify.app/)
+**Email:** [forsatyam2018@gmail.com](mailto:forsatyam2018@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [satyam-gupta-180720sg](https://www.linkedin.com/in/satyam-gupta-180720sg) &nbsp;·&nbsp; **Portfolio:** [satyam-portfolio-kappa.vercel.app](https://satyam-portfolio-kappa.vercel.app)

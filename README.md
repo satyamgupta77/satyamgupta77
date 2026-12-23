@@ -14,11 +14,19 @@
 
 I build web platforms with **Next.js** and **Node.js**, and mobile apps with **React Native**. My work covers the whole path of a product: database, API, interface, payments, and the release to Vercel or Google Play.
 
-- 💼 **Freelance full stack developer** since 2023, working with clients in India and the UK
-- 📱 **React Native trainee consultant** at GVI Centre of Excellence, May to December 2025
+- 💼 **Full Stack Developer** at Geecon Systems Pvt. Ltd., Mumbai
+- 📱 React Native training at GVI Centre of Excellence, May to December 2025
+- 🌍 **Freelance developer** since 2023, working with clients in India and the UK
 - 🎓 **MCA** (2025) and **BCA** (2023), Veer Bahadur Singh Purvanchal University
 - 🤖 Exploring **LLM tool calling** and AI features inside real products
-- 📍 Uttar Pradesh, India
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Experience
+
+<p align="center">
+  <img src="assets/experience.svg" width="98.5%" alt="Full Stack Developer at Geecon Systems Pvt. Ltd., Mira Bhayandar, Mumbai, January 2026 to present: company web products, checkout, admin panels, website CMS and customer sites. Freelance Full Stack Developer, 2023 to present, for clients in India and the UK. React Native Intern at Geecon Systems, May to December 2025: mobile screens, navigation, reusable components, REST APIs, storage and sign-in.">
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 

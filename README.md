@@ -22,32 +22,55 @@ I build web platforms with **Next.js** and **Node.js**, and mobile apps with **R
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## Featured projects
+## Built by me
+
+Projects I designed and developed on my own.
 
 <p align="center">
   <a href="https://aayu-docs.vercel.app/"><img src="assets/project-aayudocs.svg" width="49%" alt="AayuDocs: AI document workspace built with Next.js, Prisma, Clerk, Razorpay and OpenAI. Opens the live site."></a>
-  <a href="https://eventsscreenhier.com/"><img src="assets/project-events.svg" width="49%" alt="Events Screen Hire: LED screen hire site with a quote builder and admin dashboard. Opens the live site."></a>
-</p>
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.benchmark.prod"><img src="assets/project-benchmark.svg" width="49%" alt="Benchmark: React Native app for critical minerals market intelligence. Opens Google Play."></a>
-  <a href="https://play.google.com/store/apps/details?id=com.unity101.org"><img src="assets/project-unity.svg" width="49%" alt="Unity 101: community radio app with live audio streaming. Opens Google Play."></a>
-</p>
-<p align="center">
   <a href="https://github.com/satyamgupta77/hrflow"><img src="assets/project-hrflow.svg" width="49%" alt="HRFlow: HR management system built with Next.js, PostgreSQL and Prisma. Opens the source code."></a>
+</p>
+<p align="center">
   <a href="https://github.com/satyamgupta77/GenAI"><img src="assets/project-genai.svg" width="49%" alt="GenAI Assistant: tool-calling chat assistant built with Groq and Tavily. Opens the source code."></a>
+  <a href="https://github.com/satyamgupta77/country-population"><img src="assets/project-worldatlas.svg" width="49%" alt="WorldAtlas: country explorer built with React and Vite. Opens the source code."></a>
+</p>
+
+Also solo: [PortfolioS](https://github.com/satyamgupta77/PortfolioS), an animated portfolio in Next.js and GSAP, and [Snake Game](https://github.com/satyamgupta77/Snack-Game) in plain JavaScript.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Company and team projects
+
+Client and company work built with other developers. Each card says what I worked on.
+
+<p align="center">
+  <a href="https://eventsscreenhier.com/"><img src="assets/project-events.svg" width="49%" alt="Events Screen Hire: lead contributor on the site, quote builder and admin dashboard. Opens the live site."></a>
+  <a href="https://azal-international-ecru.vercel.app/"><img src="assets/project-azal.svg" width="49%" alt="Azal International: carpet showroom site built with React and GSAP. Opens the live site."></a>
+</p>
+<p align="center">
+  <a href="https://www.cyberforenx.in/"><img src="assets/project-cyberforenx.svg" width="49%" alt="CyberForenX: home, careers, services and resource pages. Opens the live site."></a>
+  <a href="https://www.gnsspices.com/"><img src="assets/project-gns.svg" width="49%" alt="GNS Spices: checkout, payments, order emails and category admin. Opens the live site."></a>
+</p>
+<p align="center">
+  <a href="https://www.neevrealty.com/"><img src="assets/project-neev.svg" width="49%" alt="Neev Realty: property listing and detail pages. Opens the live site."></a>
+  <a href="https://www.zipeertech.in/"><img src="assets/project-zipeertech.svg" width="49%" alt="ZipeerTech: company site redesign, call booking and SEO. Opens the live site."></a>
+</p>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.unity101.org"><img src="assets/project-unity.svg" width="49%" alt="Unity 101: community radio app with live audio. Opens Google Play."></a>
+  <a href="https://play.google.com/store/apps/details?id=com.benchmark.prod"><img src="assets/project-benchmark.svg" width="49%" alt="Benchmark: critical minerals market app, storage and networking updates. Opens Google Play."></a>
 </p>
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>More team work, including private code</b></summary>
 <br>
 
-| Project | What it is | Built with | Link |
-| :-- | :-- | :-- | :-- |
-| **Events Screen Hire** | Source code for the site above | Next.js, Prisma, NextAuth | [Code](https://github.com/satyamgupta77/event-screen-hire) |
-| **Azal International** | Showcase site for a premium carpet maker | React, Tailwind CSS | [Live](https://azal-international-ecru.vercel.app/) |
-| **WorldAtlas** | Search, sort and filter facts about every country | React, Vite, Axios | [Code](https://github.com/satyamgupta77/country-population) |
-| **PortfolioS** | Animated personal portfolio | Next.js, GSAP, Framer Motion | [Code](https://github.com/satyamgupta77/PortfolioS) |
-| **Snake Game** | The classic, speeding up as you score, with a saved high score | JavaScript, HTML, CSS | [Code](https://github.com/satyamgupta77/Snack-Game) |
+| Project | My part | Built with |
+| :-- | :-- | :-- |
+| **School management ERP** (private) | Login and roles, gate security, library and transport modules, automated tests | Next.js, PostgreSQL, Prisma, TanStack Query |
+| **Event website CMS** (private) | Website import and export, drag-and-drop pages, forms, bug fixing | Next.js, Prisma, MariaDB |
+| **Banner printing store** (private) | Checkout, order status emails, product catalogue, session security | Next.js, Prisma, Tailwind CSS |
+| **Visual website builder** (private) | Inline editor, link manager, media uploads with WebP conversion, CSV import | Next.js, TypeScript |
+| **[AI video studio](https://github.com/riyapal8355/video-ai-tools)** | Studio editor and text-to-speech fixes | Next.js, Prisma, FFmpeg, BullMQ |
 
 </details>
 

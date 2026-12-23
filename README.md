@@ -36,14 +36,14 @@ Real products built with teams and clients. Each card shows my role and what I w
 
 <p align="center">
   <a href="https://eventsscreenhier.com/"><img src="assets/project-events.svg" width="49%" alt="Events Screen Hire, lead contributor: site, quote builder and admin dashboard. Opens the live site."></a>
-  <a href="https://expo-pilot.co.uk/"><img src="assets/project-expopilot.svg" width="49%" alt="ExpoPilot, team project: page builder, website import and export, and forms for the event CMS. Opens the live site."></a>
+  <a href="https://expopilot.uk/"><img src="assets/project-expopilot.svg" width="49%" alt="ExpoPilot, team project: page builder, website import and export, and forms for the event CMS. Opens the live site."></a>
 </p>
 <p align="center">
   <a href="https://azal-international-ecru.vercel.app/"><img src="assets/project-azal.svg" width="49%" alt="Azal International, main developer: carpet showroom site in React and GSAP. Opens the live site."></a>
   <a href="https://www.gnsspices.com/"><img src="assets/project-gns.svg" width="49%" alt="GNS Spices, team project: checkout, payments, order emails and category admin. Opens the live site."></a>
 </p>
 <p align="center">
-  <img src="assets/project-bannerpress.svg" width="49%" alt="BannerPress, team project: checkout, order emails, catalogue and session security for a banner printing shop. Private code.">
+  <a href="https://www.bannerpress.co.uk/"><img src="assets/project-bannerpress.svg" width="49%" alt="BannerPress, team project: checkout, order emails, catalogue and session security for a UK print shop. Opens the live site."></a>
   <a href="https://www.cyberforenx.in/"><img src="assets/project-cyberforenx.svg" width="49%" alt="CyberForenX, team project: home, careers and service pages, mega menu and SEO. Opens the live site."></a>
 </p>
 <p align="center">
